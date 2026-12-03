@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PruebaPrimerParcialMobile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+def06b6d99d164d5fca6c45e79b8f0a28f7e5ea4")]
 [assembly: System.Reflection.AssemblyProductAttribute("PruebaPrimerParcialMobile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PruebaPrimerParcialMobile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

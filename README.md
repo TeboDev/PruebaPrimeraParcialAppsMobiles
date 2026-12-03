@@ -47,7 +47,8 @@ PruebaPrimerParcialMobile/
 Primero clona el repositorio:
 
 ```bash
-git clone https://github.com/TeboDev/PruebaPrimerParcialMaestro-Detalle
+git clone https://github.com/TeboDev/PruebaPrimeraParcialAppsMobiles
+
 cd PruebaPrimerParcialMobile
 ```
 
